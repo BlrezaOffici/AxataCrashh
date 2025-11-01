@@ -1,0 +1,30 @@
+[
+  {
+    "username": "Blrezaofficial",
+    "password": "admin",
+    "role": "owner",
+    "expiresAt": null,
+    "createdAt": 1761294842219
+  },
+  {
+    "username": "renz",
+    "password": "renz",
+    "role": "reseller",
+    "expiresAt": null,
+    "createdAt": 1761376459650
+  },
+  {
+    "username": "febzz",
+    "password": "febz",
+    "role": "reseller",
+    "expiresAt": 1764153121044,
+    "createdAt": 1761561121044
+  },
+  {
+    "username": "buyer",
+    "password": "buyer",
+    "role": "owner",
+    "expiresAt": null,
+    "createdAt": 1761748182230
+  }
+]
